@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://captainxq.me">
-    <img src="https://raw.githubusercontent.com/zhangxq0606-ctrl/zhangxq0606-ctrl/output/console.svg" alt="BitPirate — Software, AI &amp; digital artifacts" width="100%" />
+    <img src="https://raw.githubusercontent.com/zhangxq0606-ctrl/zhangxq0606-ctrl/output/console.svg" alt="BitPirate — Build things that actually run." width="100%" />
   </a>
 </p>
 
