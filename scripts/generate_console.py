@@ -38,31 +38,24 @@ SVG_STYLE = """
       .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
       @keyframes sweepArc {
-        0% { stroke-dashoffset: 210; opacity: 0; }
-        25% { opacity: 0.9; }
-        75% { opacity: 0.9; }
-        100% { stroke-dashoffset: -210; opacity: 0; }
-      }
-      @keyframes sweepArcBrass {
-        0% { stroke-dashoffset: -100; opacity: 0; }
-        20% { opacity: 0.88; }
-        80% { opacity: 0.88; }
-        100% { stroke-dashoffset: 28; opacity: 0; }
+        0% { stroke-dashoffset: 28; opacity: 0; }
+        18% { opacity: 0.9; }
+        82% { opacity: 0.9; }
+        100% { stroke-dashoffset: -100; opacity: 0; }
       }
       @keyframes sonar1 { 0%, 100% { opacity: 0.38; } 30% { opacity: 1; } 65% { opacity: 0.38; } }
       @keyframes sonar2 { 0%, 100% { opacity: 0.24; } 48% { opacity: 0.85; } 82% { opacity: 0.24; } }
       @keyframes sonar3 { 0%, 100% { opacity: 0.14; } 66% { opacity: 0.65; } 95% { opacity: 0.14; } }
       @keyframes beacon { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
       @keyframes starBreathe { 0%, 100% { opacity: 0.48; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.08); } }
-      .arc-sweep { stroke-dasharray: 44 180; animation: sweepArc 5.4s ease-in-out infinite; }
-      .arc-sweep-brass { stroke-dasharray: 28 140; animation: sweepArcBrass 5.4s ease-in-out -2.7s infinite; }
+      .arc-sweep { stroke-dasharray: 28 140; animation: sweepArc 5.4s ease-in-out infinite; }
       .s1 { animation: sonar1 3.8s ease-in-out infinite; }
       .s2 { animation: sonar2 3.8s ease-in-out infinite; }
       .s3 { animation: sonar3 3.8s ease-in-out infinite; }
       .beacon { animation: beacon 3.4s ease-in-out infinite; }
       .star { transform-box: fill-box; transform-origin: center; animation: starBreathe 4.8s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .arc-sweep, .arc-sweep-brass, .s1, .s2, .s3, .beacon, .star { animation: none; }
+        .arc-sweep, .s1, .s2, .s3, .beacon, .star { animation: none; }
       }
 """
 
@@ -276,10 +269,10 @@ def render_svg(last30: list[int]) -> str:
 
   <g transform="translate(566, 2)">
     <path class="star" fill="#e2b45d" d="M 32 22 L 33.8 28.6 L 40 30.4 L 33.8 32.2 L 32 38.8 L 30.2 32.2 L 24 30.4 L 30.2 28.6 Z"/>
-    <path d="M 176 18 C 230 28, 268 62, 278 112" fill="none" stroke="#67e8f9" stroke-opacity="0.26" stroke-width="1.3"/>
-    <path class="arc-sweep" d="M 176 18 C 230 28, 268 62, 278 112" fill="none" stroke="#67e8f9" stroke-width="1.8" stroke-linecap="round"/>
-    <path d="M 22 96 C 36 130, 72 150, 118 156" fill="none" stroke="#e2b45d" stroke-opacity="0.24" stroke-width="1.15"/>
-    <path class="arc-sweep-brass" pathLength="100" d="M 22 96 C 36 130, 72 150, 118 156" fill="none" stroke="#e2b45d" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M 178 16 C 228 24, 266 56, 276 102" fill="none" stroke="#67e8f9" stroke-opacity="0.26" stroke-width="1.25"/>
+    <path class="arc-sweep" pathLength="100" d="M 178 16 C 228 24, 266 56, 276 102" fill="none" stroke="#67e8f9" stroke-width="1.85" stroke-linecap="round"/>
+    <path d="M 122 152 C 72 144, 34 112, 24 66" fill="none" stroke="#e2b45d" stroke-opacity="0.26" stroke-width="1.25"/>
+    <path class="arc-sweep" pathLength="100" d="M 122 152 C 72 144, 34 112, 24 66" fill="none" stroke="#e2b45d" stroke-width="1.85" stroke-linecap="round"/>
     <g transform="translate(46, 22) scale(1.16)">
       <g fill="none" stroke="#67e8f9" stroke-width="2.1" stroke-linecap="square">
         <path class="s1" d="M78 25v-10h8v10"/>
