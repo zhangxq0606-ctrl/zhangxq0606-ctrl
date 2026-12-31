@@ -265,7 +265,7 @@ def render_svg(last30: list[int]) -> str:
   <text x="52" y="50" class="mono" font-size="11.5" font-weight="600" fill="#c7b593" letter-spacing="1.8">BITPIRATE</text>
 
   <path d="{HEADLINE_PATH}" fill="#f4f2ec"/>
-  <text x="38" y="135" class="sans" font-size="15" fill="#b4b0a6">少谈概念，多把东西做出来。</text>
+  <text x="38" y="135" class="sans" font-size="15" fill="#b4b0a6">把模糊的问题，做成真实运行的产品。</text>
 
   <g transform="translate(566, 2)">
     <path class="star" fill="#e2b45d" d="M 32 22 L 33.8 28.6 L 40 30.4 L 33.8 32.2 L 32 38.8 L 30.2 32.2 L 24 30.4 L 30.2 28.6 Z"/>
